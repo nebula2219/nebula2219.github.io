@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AO3镜像站_同人作品阅读导航_无障碍访问指南</title>
+<meta name="description" content="AO3镜像站提供同人作品阅读导航与无障碍访问指南，整理常见访问方式、搜索技巧、标签筛选与作品收藏建议，帮助读者安全稳定地阅读同人作品。">
+<meta name="keywords" content="AO3镜像站,同人作品阅读,AO3导航,同人小说平台">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="AO3镜像站_同人作品阅读导航_无障碍访问指南">
+<meta property="og:description" content="整理AO3镜像站访问方式、搜索技巧与标签筛选经验，帮助读者稳定阅读同人作品。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6b62;
+  --brand-dark:#1f4a44;
+  --brand-soft:#e6f2ef;
+  --accent:#c2553a;
+  --accent-soft:#fbeae5;
+  --ink:#1e2a28;
+  --muted:#5b6b68;
+  --line:#d6e2df;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(31,74,68,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,250,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.25rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main-nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{font-size:.95rem;color:var(--muted);padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main-nav a:hover,nav.main-nav a:focus{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.hero{
+  background:linear-gradient(135deg,#eaf5f2 0%,#f7fbfa 60%,#fdf3ef 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.65rem,3.6vw,2.5rem);line-height:1.3;margin:0 0 1rem;color:var(--brand-dark)}
+.hero p{color:var(--muted);margin:0 0 1.2rem;font-size:1.02rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:600;
+  border:1px solid var(--brand);color:var(--brand-dark);background:#fff;
+  transition:.2s;cursor:pointer;font-size:.95rem;
+}
+.btn.primary{background:var(--brand);color:#fff}
+.btn:hover,.btn:focus{transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.section{padding:3rem 0}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--brand-dark)}
+.section-head p{color:var(--muted);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(31,74,68,.04);transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd8d2}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark)}
+.card p{color:var(--muted);font-size:.95rem;margin:0}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.5rem;
+}
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.3rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:240px}
+.search-box input{
+  flex:1;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);background:#fff}
+.search-box button{
+  padding:.55rem 1.1rem;border-radius:999px;border:none;background:var(--brand);color:#fff;
+  font-size:.9rem;cursor:pointer;
+}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff}
+.list-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.25s;
+}
+.entry:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.entry img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.entry-body{padding:1.1rem;flex:1;display:flex;flex-direction:column}
+.entry-body h3{margin:.3rem 0 .4rem;font-size:1.05rem;color:var(--brand-dark)}
+.entry-body p{color:var(--muted);font-size:.92rem;margin:0 0 .9rem;flex:1}
+.entry-meta{display:flex;align-items:center;gap:.7rem;font-size:.85rem;color:var(--muted);flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .7rem;font-size:.82rem;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a.open{max-height:420px;padding-bottom:1rem}
+.faq-a p{color:var(--muted);font-size:.93rem;margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.step h3{margin:.4rem 0 .4rem;font-size:1rem;color:var(--brand-dark)}
+.step p{color:var(--muted);font-size:.9rem;margin:0}
+.notice{
+  background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:10px;
+  padding:1rem 1.2rem;color:#6d3325;font-size:.93rem;margin-top:1.4rem;
+}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.panel ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:.95rem}
+.panel li{margin-bottom:.4rem}
+footer.site{background:var(--brand-dark);color:#dbeae6;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer.site p,footer.site li{font-size:.88rem;color:#c4dad5;margin:.2rem 0}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site a{color:#dbeae6}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#a9c4be;text-align:center}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand-dark);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  nav.main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.5rem 5vw}
+  nav.main-nav li{border-bottom:1px solid var(--line)}
+  nav.main-nav a{display:block;padding:.8rem 0;font-size:1rem}
+  .grid-3,.grid-2,.list-grid,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.2rem 0}
+  .hero{padding:2rem 0 1.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot"></span>AO3镜像站</div>
+    <button class="menu-toggle" id="menuToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">站点导航</a></li>
+        <li><a href="#entries">阅读入口</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#tags">标签筛选</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与声明</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>AO3镜像站：同人作品阅读导航与无障碍访问指南</h1>
+        <p>AO3镜像站是一个面向中文读者的同人作品阅读导航页面，整理了常见的访问方式、搜索技巧、标签筛选思路与作品收藏建议。无论你是刚接触同人作品阅读的新读者，还是长期关注AO3导航的老用户，都能在这里找到清晰、可操作的参考信息。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#entries">浏览阅读入口</a>
+          <a class="btn" href="#guide">查看使用指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="书架与摊开的书籍，象征同人作品阅读与AO3镜像站的资料整理" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>为什么需要一份AO3镜像站导航</h2>
+        <p>同人作品阅读常常受限于访问稳定性、语言界面和检索效率。一份结构清晰的导航，可以帮助读者把时间花在阅读本身，而不是反复摸索入口。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag">访问稳定</span>
+          <h3>整理可用的访问入口</h3>
+          <p>AO3镜像站的导航作用，在于把分散的访问线索汇总到一处，减少逐个尝试的时间成本。入口信息会随网络环境变化而调整，建议读者以页面标注的更新时间作为参考，并优先选择延迟较低、页面加载完整的地址。</p>
+        </div>
+        <div class="card">
+          <span class="tag">检索效率</span>
+          <h3>搜索与标签的双重路径</h3>
+          <p>同人作品数量庞大，仅靠关键词搜索往往难以精准命中。AO3镜像站导航中提供搜索框与标签筛选的组合思路，先用关键词缩小范围，再用标签过滤关系设定与分级提示，能显著提升阅读体验。</p>
+        </div>
+        <div class="card">
+          <span class="tag">阅读安全</span>
+          <h3>提示分级与内容标识</h3>
+          <p>阅读同人作品前，先确认作品的分级、警告标签与关系标签，是避免内容不适的基础操作。导航页会引导读者查看标签信息与作者说明，形成先了解、再点击的阅读习惯，让探索过程更安心。</p>
+        </div>
+      </div>
+      <div class="notice">提示：本页面为导航与经验分享，所提及的阅读入口与操作建议以教育、研究用途为主，请读者遵守所在地法律法规与平台条款，尊重原作者与同人创作者。</div>
+    </div>
+  </section>
+
+  <section class="section" id="entries">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>AO3镜像站阅读入口与主题专区</h2>
+        <p>以下为按阅读场景整理的主题专区，支持关键词过滤与标签筛选。每次搜索都会实时显示匹配结果数量。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索专区名称、标签或关键词" aria-label="搜索阅读专区">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="新手指南">新手指南</button>
+          <button class="chip" data-tag="标签技巧">标签技巧</button>
+          <button class="chip" data-tag="长篇连载">长篇连载</button>
+          <button class="chip" data-tag="短篇合集">短篇合集</button>
+        </div>
+      </div>
+      <p id="resultCount" aria-live="polite" style="color:var(--muted);font-size:.9rem;margin:0 0 1rem"></p>
+      <div class="list-grid" id="entryList">
+        <article class="entry" data-tags="新手指南" data-keywords="新手指南 AO3镜像站 阅读流程 分级 警告标签">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="桌上摊开的书与笔记本，代表同人作品阅读新手指南" loading="lazy">
+          <div class="entry-body">
+            <span class="tag">新手指南</span>
+            <h3>第一次使用AO3镜像站该做什么</h3>
+            <p>先阅读站内说明，再确认作品分级，随后通过标签组合检索。新手阶段的重点是学会看懂警告标签与关系标签，而不是急于批量打开作品。</p>
+            <div class="entry-meta">
+              <button class="icon-btn like" type="button" aria-label="点赞">♥ <span>126</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="entry" data-tags="标签技巧" data-keywords="标签技巧 搜索 排除 过滤 排序">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=70" alt="图书馆长排书架，象征通过标签筛选检索同人作品" loading="lazy">
+          <div class="entry-body">
+            <span class="tag">标签技巧</span>
+            <h3>用排除法与排序提高命中率</h3>
+            <p>关键词加排除标签，是缩小范围的常用组合。先按更新日期排序浏览新鲜内容，再切换热度排序回看经典作品，两种方式交替使用效果更好。</p>
+            <div class="entry-meta">
+              <button class="icon-btn like" type="button" aria-label="点赞">♥ <span>98</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="entry" data-tags="长篇连载" data-keywords="长篇连载 更新 订阅 追更">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=800&q=70" alt="堆叠的书籍与暖色灯光，对应长篇连载追更场景" loading="lazy">
+          <div class="entry-body">
+            <span class="tag">长篇连载</span>
+            <h3>长篇连载的追更与整理习惯</h3>
+            <p>长篇作品适合建立个人阅读清单，记录章节进度与关键设定。遇到停更或缓更的作者，可在作品页留言鼓励，这是同人作品阅读社区的常见交流方式。</p>
+            <div class="entry-meta">
+              <button class="icon-btn like" type="button" aria-label="点赞">♥ <span>174</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="entry" data-tags="短篇合集" data-keywords="短篇合集 碎片时间 通勤 快速阅读">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=70" alt="地铁车窗边的阅读场景，对应短篇合集碎片时间阅读" loading="lazy">
+          <div class="entry-body">
+            <span class="tag">短篇合集</span>
+            <h3>短篇合集的碎片时间阅读法</h3>
+            <p>通勤与午休适合阅读短篇合集。按字数排序、筛选已完结作品，可以在短时间内获得完整阅读体验，也便于连续浏览多个作者的风格差异。</p>
+            <div class="entry-meta">
+              <button class="icon-btn like" type="button" aria-label="点赞">♥ <span>83</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>AO3镜像站使用指南：四步建立稳定阅读流程</h2>
+        <p>把访问、检索、筛选与收藏四个动作固定下来，能明显降低同人作品阅读中的重复劳动。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认入口状态</h3>
+          <p>打开导航页后先看入口标注的更新时间与加载状态，选择响应正常的地址进入。</p>
+        </div>
+        <div class="step">
+          <h3>组合关键词检索</h3>
+          <p>用主题词加角色名或关系标签进行搜索，必要时加入排除条件剔除不适内容。</p>
+        </div>
+        <div class="step">
+          <h3>阅读标签与说明</h3>
+          <p>查看分级、警告与作者说明，确认作品篇幅、完结状态与更新频率后再开始阅读。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与复盘</h3>
+          <p>收藏值得重读的作品，记录喜欢的标签组合，逐步形成个人化的阅读档案。</p>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:1.8rem">
+        <div class="panel">
+          <h3>搜索效率的三个小细节</h3>
+          <ul>
+            <li>关键词尽量使用作品实际标签用语，避免长句描述。</li>
+            <li>先用较宽的标签获取结果，再逐步叠加条件收窄。</li>
+            <li>排序方式切换后再观察结果，热门与最新各有价值。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>阅读体验的常见误区</h3>
+          <ul>
+            <li>忽视分级提示，容易读到不符合预期的内容。</li>
+            <li>一次性打开过多页面，容易造成入口拥堵与加载失败。</li>
+            <li>不记录喜欢的作品，后续难以再次找到。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tags">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>标签体系与筛选逻辑解析</h2>
+        <p>理解标签之间的关系，是从海量同人作品中精准定位阅读目标的关键。AO3镜像站导航建议读者建立自己的标签词典。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>关系标签</h3>
+          <p>关系标签描述角色之间的情感或互动设定，是筛选同人作品最常用的条件之一。读者可先收藏偏好的关系标签，再围绕它扩展主题词。</p>
+        </div>
+        <div class="card">
+          <h3>分级与警告</h3>
+          <p>分级与警告标签承担内容提示职责，阅读前逐项确认可有效降低误读风险。不同平台对分级表述略有差异，需结合作品说明综合判断。</p>
+        </div>
+        <div class="card">
+          <h3>篇幅与状态</h3>
+          <p>篇幅与完结状态决定阅读节奏。长篇适合规划时间追更，短篇适合碎片阅读；已完结标记则能避免等待带来的中断感。</p>
+        </div>
+        <div class="card">
+          <h3>语言与地区</h3>
+          <p>语言筛选帮助读者快速定位可读内容。中文读者可优先查看中文作品标签，同时留意翻译作品的译者说明与授权状态。</p>
+        </div>
+        <div class="card">
+          <h3>热度与时间</h3>
+          <p>按热度排序便于发现口碑作品，按时间排序便于跟踪新作。两者结合使用，能兼顾经典与新近创作的阅读需求。</p>
+        </div>
+        <div class="card">
+          <h3>排除条件的价值</h3>
+          <p>善用排除条件可以过滤不感兴趣或不愿接触的内容，让结果列表更贴近个人偏好，也让检索过程更加高效。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>围绕AO3镜像站使用与同人作品阅读的高频疑问，点击问题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">镜像站导航能保证长期可用吗？<span>+</span></button>
+          <div class="faq-a"><p>任何入口都可能因网络环境变化而波动。建议关注导航页的更新时间标注，并在访问不畅时更换线路或稍后重试，避免短时间内高频刷新造成进一步拥堵。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索不到作品怎么办？<span>+</span></button>
+          <div class="faq-a"><p>先检查关键词拼写与语言，再尝试减少筛选条件。很多时候问题出在条件过严，而不是作品不存在。可以先用单一标签搜索，再逐步叠加主题词。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何更安全地浏览同人作品？<span>+</span></button>
+          <div class="faq-a"><p>阅读前查看分级与警告标签，不点击来源不明的外部链接，不在公共设备上保留登录状态。对于超出预期范围的内容，及时关闭页面即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品收藏后如何管理？<span>+</span></button>
+          <div class="faq-a"><p>建议按题材、作者或阅读进度自行分组记录，配合浏览器书签与本地笔记，形成可检索的个人清单，长期来看比单次保存更可靠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">尊重创作者需要注意什么？<span>+</span></button>
+          <div class="faq-a"><p>转载前确认作者授权，评论保持礼貌，不搬运付费或受限内容。良性的阅读与反馈，是同人创作持续产出的基础。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>联系与内容声明</h2>
+        <p>本页面持续更新同人作品阅读导航信息，欢迎读者反馈失效入口与使用建议。</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>内容范围</h3>
+          <p style="color:var(--muted);font-size:.95rem">本页面聚焦AO3镜像站的访问导航、检索技巧与阅读体验优化，不存储、不传播具体作品内容，所有观点仅供参考。</p>
+          <div style="margin-top:1rem;display:flex;gap:.7rem;flex-wrap:wrap">
+            <button class="btn" id="copyLink" type="button">复制页面链接</button>
+            <button class="btn" id="sharePage" type="button">分享给朋友</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>更新说明</h3>
+          <p style="color:var(--muted);font-size:.95rem">最近更新：2026年12月3日。导航信息与标签建议会按读者反馈定期修订，以保持实用性与时效性。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>AO3镜像站</h4>
+      <p>面向中文读者的同人作品阅读导航与无障碍访问指南，帮助读者高效、安心地探索同人创作世界。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">站点导航</a></li>
+        <li><a href="#entries">阅读入口</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关键词</h4>
+      <ul>
+        <li>AO3镜像站</li>
+        <li>同人作品阅读</li>
+        <li>AO3导航</li>
+        <li>标签筛选技巧</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">© 2026 AO3镜像站导航页 · 内容仅供阅读参考 · 请尊重原创与同人创作者</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "AO3镜像站",
+  "alternateName": "AO3镜像站同人作品阅读导航",
+  "description": "AO3镜像站提供同人作品阅读导航与无障碍访问指南，整理常见访问方式、搜索技巧、标签筛选与收藏建议。",
+  "inLanguage": "zh-CN",
+  "url": "https://example.com/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "AO3镜像站导航组"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent='菜单';
+    }
+  });
+
+  var entries=Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var resultCount=document.getElementById('resultCount');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeTag='all';
+
+  function filter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    entries.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.getAttribute('data-keywords')+' '+card.querySelector('h3').textContent+' '+card.querySelector('p').textContent).toLowerCase();
+      var tagOk=activeTag==='all'||tags.indexOf(activeTag)>-1;
+      var kwOk=kw===''||text.indexOf(kw)>-1;
+      if(tagOk&&kwOk){card.style.display='';visible++;}else{card.style.display='none';}
+    });
+    resultCount.textContent='共找到 '+visible+' 个匹配专区'+(kw?'，关键词：'+searchInput.value.trim():'');
+  }
+  searchBtn.addEventListener('click',filter);
+  searchInput.addEventListener('input',filter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();filter();}});
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      filter();
+    });
+  });
+  filter();
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var answer=btn.nextElementSibling;
+      var isOpen=answer.classList.contains('open');
+      document.querySelectorAll('.faq-a').forEach(function(a){a.classList.remove('open');});
+      document.querySelectorAll('.faq-q').forEach(function(b){
+        b.setAttribute('aria-expanded','false');
+        b.querySelector('span').textContent='+';
+      });
+      if(!isOpen){
+        answer.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        btn.querySelector('span').textContent='−';
+      }
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('span');
+      var count=parseInt(num.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent=count-1;
+      }else{
+        btn.classList.add('liked');
+        num.textContent=count+1;
+      }
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+  document.getElementById('sharePage').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('请复制地址栏链接分享给朋友');
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
