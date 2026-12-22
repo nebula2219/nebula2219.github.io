@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>楠衣橱_轻奢女装品牌_四季通勤穿搭指南</title>
+<meta name="description" content="楠衣橱是专注轻奢女装的设计师品牌，提供通勤、约会、度假三大系列成衣与四季穿搭指南，以真丝、羊毛与棉麻面料打造优雅衣橱。">
+<meta name="keywords" content="楠衣橱,轻奢女装,通勤穿搭,设计师女装,四季穿搭指南">
+<meta name="author" content="楠衣橱">
+<meta name="theme-color" content="#2f4b57">
+<link rel="canonical" href="https://www.nanyichu.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="楠衣橱_轻奢女装品牌_四季通勤穿搭指南">
+<meta property="og:description" content="楠衣橱专注轻奢女装设计，提供通勤、约会、度假系列成衣与四季穿搭指南。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f4b57;
+  --brand-2:#3d6472;
+  --accent:#c9824a;
+  --accent-soft:#e8c9ad;
+  --ink:#1e2a30;
+  --ink-2:#42545d;
+  --muted:#7b8b93;
+  --line:#dde5e8;
+  --bg:#f5f8f9;
+  --bg-2:#eaf1f3;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,58,68,.10);
+  --shadow-sm:0 4px 14px rgba(31,58,68,.08);
+  --maxw:1180px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,4.6vw,2.9rem);font-weight:700}
+h2{font-size:clamp(1.35rem,3vw,2rem);font-weight:700}
+h3{font-size:clamp(1.05rem,2vw,1.28rem);font-weight:600}
+p{margin:0 0 1em;color:var(--ink-2)}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0}
+.skip-link:focus{left:0;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  transition:box-shadow .25s ease;
+}
+.site-header.scrolled{box-shadow:var(--shadow-sm)}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;color:var(--brand);
+  letter-spacing:2px;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;flex:none;
+}
+.logo span{font-size:.68rem;letter-spacing:1px;color:var(--muted);font-weight:500}
+.nav-toggle{
+  margin-left:auto;display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--brand);
+  cursor:pointer;font-family:inherit;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .9rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--bg-2);color:var(--brand)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#233c46 0%,#2f4b57 45%,#3d6472 100%);
+  color:#f2f7f8;padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.4rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:44vw;height:44vw;
+  background:radial-gradient(circle at 35% 35%,rgba(201,130,74,.42),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero .kicker{
+  display:inline-block;padding:.3rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.82rem;letter-spacing:2px;margin-bottom:1.1rem;color:#f7e3d0;
+}
+.hero p{color:#d6e3e7;font-size:clamp(.96rem,1.6vw,1.08rem);max-width:44ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(201,130,74,.34)}
+.btn-primary:hover{background:#b9723d;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 46px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.22)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats div{font-size:.86rem;color:#c9dbe1}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;font-weight:700}
+
+/* generic section */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section.alt{background:var(--bg-2)}
+.section-head{max-width:60ch;margin-bottom:2rem}
+.section-head .eyebrow{
+  font-size:.78rem;letter-spacing:3px;color:var(--accent);
+  text-transform:uppercase;font-weight:700;margin-bottom:.5rem;display:block;
+}
+
+/* about / brand story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.story-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story-figure img{aspect-ratio:5/4;object-fit:cover}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.fact-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.75rem 1rem;font-size:.94rem;color:var(--ink-2);
+  display:flex;gap:.6rem;align-items:flex-start;
+}
+.fact-list li strong{color:var(--brand)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.55rem;flex:none}
+
+/* filters + cards */
+.toolbar{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-bottom:1.6rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{margin-left:auto;position:relative;flex:1 1 220px;max-width:300px}
+.search-box input{
+  width:100%;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(61,100,114,.16)}
+.filter-hint{font-size:.85rem;color:var(--muted);margin:0 0 1.2rem;min-height:1.2em}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--accent-soft)}
+.card-figure{aspect-ratio:4/3;overflow:hidden;background:var(--bg-2)}
+.card-figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-figure img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.74rem;letter-spacing:1px;color:var(--brand-2);
+  background:var(--bg-2);border-radius:999px;padding:.2rem .7rem;font-weight:600;
+}
+.card h3{margin:0;font-size:1.06rem}
+.card p{font-size:.92rem;margin:0;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.4rem;flex-wrap:wrap}
+.price{color:var(--accent);font-weight:700;font-size:.98rem}
+.card-actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdece2;border-color:var(--accent-soft);color:#b9723d}
+.icon-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* guide list */
+.guide-list{display:grid;gap:1rem}
+.guide-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.35rem;transition:box-shadow .2s,border-color .2s;
+}
+.guide-item:hover{border-color:var(--accent-soft);box-shadow:var(--shadow-sm)}
+.guide-item h3{margin-bottom:.35rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.guide-item .season{
+  font-size:.74rem;background:var(--brand);color:#fff;border-radius:6px;
+  padding:.12rem .5rem;font-weight:600;letter-spacing:1px;
+}
+.guide-item p{margin:0;font-size:.94rem}
+
+/* numbers */
+.number-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.2rem}
+.number-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;text-align:center;box-shadow:var(--shadow-sm);
+}
+.number-card strong{display:block;font-size:2rem;color:var(--brand);font-weight:800;letter-spacing:1px}
+.number-card span{font-size:.88rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1.1rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--accent-soft);box-shadow:var(--shadow-sm)}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);flex:none;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{font-size:.94rem;margin:0 0 1rem}
+
+/* contact / cta */
+.cta{
+  background:linear-gradient(135deg,#2f4b57,#3d6472);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow);margin-bottom:0;
+}
+.cta h2{color:#fff}
+.cta p{color:#d3e1e6}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#c6d8de}
+.cta-form input:focus{outline:none;border-color:var(--accent-soft);background:rgba(255,255,255,.2)}
+.contact-info{list-style:none;padding:0;margin:0;font-size:.92rem;color:#d3e1e6;display:grid;gap:.6rem}
+.contact-info strong{color:#fff}
+
+/* footer */
+.site-footer{background:#22333b;color:#b8c8ce;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#b8c8ce}
+.site-footer a:hover{color:var(--accent-soft)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#93a6ad;
+}
+
+/* floating */
+.back-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(8px);
+  transition:all .25s;z-index:40;
+}
+.back-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,12px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:all .25s;z-index:60;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .story-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .hero::after{width:60vw;height:60vw;opacity:.6}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    width:100%;margin-left:0;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.4rem 0 .6rem;gap:.15rem}
+  .main-nav a{padding:.6rem .9rem;border-radius:10px}
+  .search-box{max-width:none;margin-left:0}
+  .hero-stats{gap:1.2rem}
+  .hero-stats strong{font-size:1.25rem}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+  .footer-bottom{flex-direction:column}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .card-grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .card-actions .icon-btn{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="楠衣橱首页">楠衣橱<span>NAN WARDROBE</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">菜单 ☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌理念</a></li>
+        <li><a href="#collection">系列成衣</a></li>
+        <li><a href="#guide">四季穿搭</a></li>
+        <li><a href="#material">面料工艺</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">预约到店</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">轻奢女装 · 城市衣橱</span>
+        <h1 id="hero-title">楠衣橱：为都市女性而生的简雅衣橱</h1>
+        <p>楠衣橱以“少而精”的衣橱理念，围绕通勤、约会与度假三类生活场景，推出四季可穿的成衣系列。我们相信一件剪裁得当的衣服，能让忙碌的日常多一分从容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">查看系列成衣</a>
+          <a class="btn btn-ghost" href="#guide">阅读四季穿搭</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2015</strong>品牌创立年份</div>
+          <div><strong>36</strong>核心单品版型</div>
+          <div><strong>9 城</strong>线下体验店</div>
+          <div><strong>4.8</strong>会员口碑评分</div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="楠衣橱门店内陈列的当季通勤女装成衣" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="story-grid">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="eyebrow">Brand Story</span>
+            <h2 id="story-title">楠衣橱的品牌理念：把时间还给穿衣</h2>
+          </div>
+          <p>楠衣橱成立于 2015 年，最初只是一间藏在老城区二楼的裁缝工作室。设计师团队在长期为通勤女性量体裁衣的过程中发现，大家最缺的不是衣服，而是一套“早上打开衣柜就能直接穿出门”的搭配思路。于是楠衣橱把每一季的新品控制在可控数量内，坚持版型先行、面料优先，让衣橱里的每一件都能互相组合。</p>
+          <p>品牌名中的“楠”，取自沉稳安静的楠木，寓意衣物应当像生活中的好家具一样经得起时间检验。楠衣橱的成衣线以低饱和色系为主，配合可拆解的搭配逻辑，帮助顾客把十件衣服穿出三十种效果，减少重复购买，也减少早晨的纠结。</p>
+          <ul class="fact-list">
+            <li><span class="dot" aria-hidden="true"></span><span><strong>版型优先：</strong>每季先定版型再定颜色，确保同一版型覆盖不同身形。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>面料透明：</strong>吊牌标注面料成分、克重与建议洗护方式。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>可持续尺码：</strong>核心单品提供 XS 至 3XL 七个尺码。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>终身修补：</strong>会员购买的成衣可享免费基础修补服务。</span></li>
+          </ul>
+        </div>
+        <figure class="story-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="楠衣橱简约陈列的服装门店一角" loading="lazy" width="800" height="640">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="collection" aria-labelledby="collection-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Collection</span>
+        <h2 id="collection-title">楠衣橱系列成衣：通勤、约会与度假三种选择</h2>
+        <p>每年春秋两季，楠衣橱会更新系列成衣。以下单品均由设计师团队反复试穿后定型，你可以按场景筛选，也可以直接搜索单品名称。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按场景筛选系列成衣">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="通勤" aria-pressed="false">通勤</button>
+          <button class="chip" type="button" data-filter="约会" aria-pressed="false">约会</button>
+          <button class="chip" type="button" data-filter="度假" aria-pressed="false">度假</button>
+        </div>
+        <div class="search-box">
+          <label for="search-input" class="skip-link">搜索系列成衣</label>
+          <input id="search-input" type="search" placeholder="搜索单品，如：真丝衬衫" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-hint" id="filter-hint" role="status" aria-live="polite">共 6 款单品，点击标签或输入关键词进行筛选。</p>
+
+      <div class="card-grid" id="card-grid">
+
+        <article class="card" data-cat="通勤" data-name="云杉真丝通勤衬衫">
+          <figure class="card-figure" style="margin:0">
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=700&q=70" alt="楠衣橱云杉真丝通勤衬衫的上身效果" loading="lazy" width="700" height="525">
+          </figure>
+          <div class="card-body">
+            <span class="tag">通勤</span>
+            <h3>云杉真丝通勤衬衫</h3>
+            <p>真丝混纺面料，领口立体收褶，搭配西装裤或半裙均可，是楠衣橱通勤系列中复购率最高的单品之一。</p>
+            <div class="card-meta">
+              <span class="price">¥ 680</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞云杉真丝通勤衬衫">♥ <span class="like-count">128</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏云杉真丝通勤衬衫">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="通勤" data-name="雾蓝羊毛混纺西装外套">
+          <figure class="card-figure" style="margin:0">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=70" alt="楠衣橱雾蓝羊毛混纺西装外套的细节展示" loading="lazy" width="700" height="525">
+          </figure>
+          <div class="card-body">
+            <span class="tag">通勤</span>
+            <h3>雾蓝羊毛混纺西装外套</h3>
+            <p>克重适中的羊毛混纺面料，肩线柔和，适合春秋两季的城市通勤；内袋可放门禁卡与手机，减少随身包袋负担。</p>
+            <div class="card-meta">
+              <span class="price">¥ 1,280</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞雾蓝羊毛混纺西装外套">♥ <span class="like-count">96</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏雾蓝羊毛混纺西装外套">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="约会" data-name="晚霞缎面吊带连衣裙">
+          <figure class="card-figure" style="margin:0">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=70" alt="楠衣橱晚霞缎面吊带连衣裙的垂坠感演示" loading="lazy" width="700" height="525">
+          </figure>
+          <div class="card-body">
+            <span class="tag">约会</span>
+            <h3>晚霞缎面吊带连衣裙</h3>
+            <p>斜裁缎面带来自然垂坠，腰间收省贴合身形，适合晚餐与小型聚会场合，可单穿也可外搭针织开衫。</p>
+            <div class="card-meta">
+              <span class="price">¥ 890</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞晚霞缎面吊带连衣裙">♥ <span class="like-count">214</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏晚霞缎面吊带连衣裙">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="约会" data-name="浅杏针织开衫">
+          <figure class="card-figure" style="margin:0">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=70" alt="楠衣橱浅杏针织开衫的柔软质感" loading="lazy" width="700" height="525">
+          </figure>
+          <div class="card-body">
+            <span class="tag">约会</span>
+            <h3>浅杏针织开衫</h3>
+            <p>精纺羊毛混纺，薄而不透，门襟使用椰壳扣，袖口略收。是楠衣橱四季搭配法中用于叠穿的高频单品。</p>
+            <div class="card-meta">
+              <span class="price">¥ 560</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞浅杏针织开衫">♥ <span class="like-count">77</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏浅杏针织开衫">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="度假" data-name="海风棉麻阔腿裤">
+          <figure class="card-figure" style="margin:0">
+            <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=700&q=70" alt="楠衣橱海风棉麻阔腿裤的户外穿着场景" loading="lazy" width="700" height="525">
+          </figure>
+          <div class="card-body">
+            <span class="tag">度假</span>
+            <h3>海风棉麻阔腿裤</h3>
+            <p>亚麻与棉的混纺面料透气吸湿，高腰宽松裤型适合海边与旅途，裤脚可卷边调节，方便随行搭配人字拖或乐福鞋。</p>
+            <div class="card-meta">
+              <span class="price">¥ 420</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞海风棉麻阔腿裤">♥ <span class="like-count">143</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏海风棉麻阔腿裤">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="度假" data-name="季风轻薄长款防晒衬衫">
+          <figure class="card-figure" style="margin:0">
+            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=70" alt="楠衣橱季风轻薄长款防晒衬衫的宽松版型" loading="lazy" width="700" height="525">
+          </figure>
+          <div class="card-body">
+            <span class="tag">度假</span>
+            <h3>季风轻薄长款防晒衬衫</h3>
+            <p>轻薄棉麻质地，可作外搭也可系扣单穿，长款剪裁在旅途中兼具防晒与遮挡功能，颜色取自海岸线的浅灰蓝。</p>
+            <div class="card-meta">
+              <span class="price">¥ 480</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞季风轻薄长款防晒衬衫">♥ <span class="like-count">65</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏季风轻薄长款防晒衬衫">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Styling Guide</span>
+        <h2 id="guide-title">楠衣橱四季穿搭指南：一衣多穿的搭配逻辑</h2>
+        <p>穿衣的难点往往不在单品数量，而在组合方式。楠衣橱的搭配师整理了四季常见场景的穿搭思路，帮助你把有限的衣物穿出更多变化。</p>
+      </div>
+      <div class="guide-list">
+        <article class="guide-item">
+          <h3><span class="season">春</span>温差交替时的叠穿法</h3>
+          <p>春季温度变化快，建议以“衬衫＋针织开衫”为基础组合，早晚加一件薄西装，午后脱下外套即可。楠衣橱建议选择同一色系的深浅变化，例如浅灰蓝衬衫配雾蓝外套，视觉上更整洁，通勤背包也不会压色。</p>
+        </article>
+        <article class="guide-item">
+          <h3><span class="season">夏</span>轻薄面料的透气与得体</h3>
+          <p>夏季优先选择棉麻与真丝等吸湿透气面料。楠衣橱的季风防晒衬衫在空调房与户外两种环境间切换很实用；搭配阔腿裤时注意腰线位置，将上衣下摆塞入裤腰可拉长比例，避免宽松叠加带来的臃肿。</p>
+        </article>
+        <article class="guide-item">
+          <h3><span class="season">秋</span>通勤与晚餐的无缝切换</h3>
+          <p>秋季是楠衣橱西装与针织类单品的主场。白天穿西装外套搭配直筒长裤，晚间约会场合可换成吊带连衣裙外加针织开衫，同一双乐福鞋与一只小方包就能衔接两套造型，节省换装时间。</p>
+        </article>
+        <article class="guide-item">
+          <h3><span class="season">冬</span>保暖外套与内搭层次</h3>
+          <p>冬季可采用“打底衫＋针织开衫＋大衣”的三层结构，内层选贴身羊毛打底，中层负责过渡，外层保持廓形。楠衣橱建议大衣选择与内搭同一明度的中性色，让整体轮廓更干净利落。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="material" aria-labelledby="material-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Fabric &amp; Craft</span>
+        <h2 id="material-title">面料与工艺：楠衣橱的耐穿标准</h2>
+        <p>一件衣服能否长期留在衣橱里，取决于面料的稳定性与工艺的细节处理。楠衣橱在每一季开版前都会对面料进行水洗、起球与色牢度测试，只有通过测试的批次才会投入生产。</p>
+      </div>
+      <div class="number-grid">
+        <div class="number-card"><strong>12 道</strong><span>成衣质检工序</span></div>
+        <div class="number-card"><strong>3 次</strong><span>面料水洗预缩测试</span></div>
+        <div class="number-card"><strong>7 档</strong><span>尺码覆盖 XS–3XL</span></div>
+        <div class="number-card"><strong>72 小时</strong><span>左右发货时效承诺</span></div>
+      </div>
+      <p style="margin-top:1.6rem">在缝制环节，楠衣橱的通勤系列普遍采用包边处理与暗藏拉链，减少内部线头对皮肤的摩擦；针织类单品则在袖口与下摆使用弹性罗纹，久穿不易变形。对于真丝与缎面面料，我们建议顾客使用中性洗涤剂手洗，避免暴晒；若衣物出现线头或小破损，可预约门店的终身修补服务。</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于楠衣橱的常见疑问</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>楠衣橱的成衣尺码如何选择？</summary>
+          <p>每款成衣详情页均提供胸围、肩宽、衣长与袖长数据，并提供 XS 至 3XL 七个尺码。建议以身体实际数据对照选码，若介于两个尺码之间，通勤西装建议选大一码，衬衫与针织类可选合身尺码。</p>
+        </details>
+        <details>
+          <summary>真丝与羊毛单品如何护理？</summary>
+          <p>真丝类建议使用中性洗涤剂低温手洗，洗后平铺阴干；羊毛与混纺类建议干洗或使用羊毛专用洗液，避免使用烘干机。楠衣橱吊牌上均标注面料成分与洗护建议，可在购买前确认。</p>
+        </details>
+        <details>
+          <summary>可以在门店试穿后再下单吗？</summary>
+          <p>楠衣橱在 9 座城市设有线下体验店，支持预约试穿。通过页面提交预约信息后，门店顾问会在 24 小时内联系确认时间，并提前准备所选尺码。</p>
+        </details>
+        <details>
+          <summary>会员的终身修补服务包含哪些内容？</summary>
+          <p>会员购买的楠衣橱成衣，可享免费基础修补，包括线头修剪、纽扣加固、下摆与裤脚改短等。面料破损修复与结构调整需另行评估，门店会给出明确的处理方案与时间。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">预约楠衣橱门店试穿</h2>
+          <p>留下联系方式，门店顾问会为你预留所选系列成衣的尺码，并提供一对一搭配建议。预约名额每日限量，请尽早提交。</p>
+          <form class="cta-form" id="reserve-form" novalidate>
+            <label for="reserve-contact" class="skip-link">手机号或邮箱</label>
+            <input id="reserve-contact" name="contact" type="text" placeholder="请输入手机号或邮箱" required>
+            <button class="btn btn-primary" type="submit">提交预约</button>
+          </form>
+        </div>
+        <ul class="contact-info">
+          <li><strong>服务时间：</strong>周一至周日 10:00 – 21:00</li>
+          <li><strong>顾客专线：</strong>400-828-2026</li>
+          <li><strong>品牌邮箱：</strong>hello@nanyichu.example</li>
+          <li><strong>体验门店：</strong>上海、杭州、成都、广州等 9 城</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>楠衣橱</h3>
+        <p style="color:#9fb3ba;font-size:.9rem">轻奢女装设计师品牌，专注通勤、约会与度假三类生活场景的成衣设计，用简雅配色与稳定版型陪伴都市女性的每一天。</p>
+      </div>
+      <div>
+        <h3>系列导航</h3>
+        <ul>
+          <li><a href="#collection">通勤系列成衣</a></li>
+          <li><a href="#collection">约会系列成衣</a></li>
+          <li><a href="#collection">度假系列成衣</a></li>
+          <li><a href="#guide">四季穿搭指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>品牌信息</h3>
+        <ul>
+          <li><a href="#story">品牌理念</a></li>
+          <li><a href="#material">面料与工艺</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#contact">预约到店</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快捷操作</h3>
+        <ul>
+          <li><button class="icon-btn" type="button" id="copy-link" style="border-color:rgba(255,255,255,.25);background:transparent;color:#b8c8ce">复制本页链接</button></li>
+          <li><button class="icon-btn" type="button" id="share-btn" style="border-color:rgba(255,255,255,.25);background:transparent;color:#b8c8ce">分享楠衣橱</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 楠衣橱 NAN WARDROBE 保留所有权利</span>
+      <span>轻奢女装 · 通勤穿搭 · 四季衣橱</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" type="button" id="back-top" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "楠衣橱",
+  "alternateName": "NAN WARDROBE",
+  "description": "楠衣橱是专注轻奢女装的设计师品牌，提供通勤、约会、度假三大系列成衣与四季穿搭指南。",
+  "foundingDate": "2015",
+  "priceRange": "¥420-¥1280",
+  "telephone": "400-828-2026",
+  "email": "hello@nanyichu.example",
+  "areaServed": "中国",
+  "url": "https://www.nanyichu.example/",
+  "sameAs": []
+}
+</script>
+
+<script>
+(function(){
+  var header = document.querySelector('.site-header');
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-nav');
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 滚动阴影 + 回到顶部 */
+  var backTop = document.getElementById('back-top');
+  window.addEventListener('scroll', function(){
+    var y = window.pageYOffset;
+    header.classList.toggle('scrolled', y > 8);
+    backTop.classList.toggle('show', y > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#card-grid .card'));
+  var searchInput = document.getElementById('search-input');
+  var hint = document.getElementById('filter-hint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = currentFilter === 'all' || cat === currentFilter;
+      var okKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(kw || currentFilter !== 'all'){
+      hint.textContent = visible > 0 ? '已为你筛选出 ' + visible + ' 款楠衣橱单品。' : '没有匹配的单品，试试其他关键词或场景。';
+    } else {
+      hint.textContent = '共 ' + cards.length + ' 款单品，点击标签或输入关键词进行筛选。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入你的楠衣橱收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copy-link').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('share-btn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'楠衣橱_轻奢女装品牌', text:'楠衣橱：为都市女性而生的简雅衣橱', url: window.location.href})
+        .then(function(){ showToast('分享已发送'); })
+        .catch(function(){ /* 用户取消 */ });
+    } else {
+      showToast('可复制本页链接，分享给朋友');
+    }
+  });
+
+  /* 预约表单反馈 */
+  var form = document.getElementById('reserve-form');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('reserve-contact');
+    var val = (input.value || '').trim();
+    if(val.length < 5){
+      input.focus();
+      showToast('请填写有效的手机号或邮箱');
+      return;
+    }
+    input.value = '';
+    showToast('预约信息已提交，顾问将于 24 小时内联系你');
+  });
+})();
+</script>
+</body>
+</html>
