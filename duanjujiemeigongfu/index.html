@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短剧姐妹功夫_武侠短剧女团_功夫短剧姐妹品牌</title>
+<meta name="description" content="短剧姐妹功夫官方品牌站，专注武侠动作短剧创作，集结功夫姐妹女团、动作编剧与武指团队，提供短剧定制与IP孵化服务。">
+<meta name="keywords" content="短剧姐妹功夫,武侠短剧,功夫短剧,姐妹女团,动作短剧,短剧IP">
+<link rel="canonical" href="https://www.duanju-jm-kungfu.example/">
+<meta property="og:title" content="短剧姐妹功夫_武侠短剧女团_功夫短剧姐妹品牌">
+<meta property="og:description" content="短剧姐妹功夫官方品牌站，专注武侠动作短剧创作，集结功夫姐妹女团、动作编剧与武指团队。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#14181f;
+  --ink-soft:#3b4351;
+  --brand:#c02e3a;
+  --brand-deep:#8d1f29;
+  --brand-light:#f2b8bd;
+  --accent:#d9a441;
+  --bg:#f6f3ef;
+  --bg-2:#ffffff;
+  --line:#e3ddd5;
+  --radius:14px;
+  --shadow:0 10px 30px -18px rgba(20,24,31,.55);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;outline-offset:3px;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+section[id]{scroll-margin-top:76px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,243,239,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px;}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;font-size:.9rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);
+}
+.logo span{color:var(--brand);}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.35rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:8px;font-size:.94rem;
+  color:var(--ink-soft);text-decoration:none;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#ece6de;color:var(--brand-deep);text-decoration:none;}
+.main-nav a.is-active{color:var(--brand);font-weight:600;background:#f7e7e8;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--bg-2);color:var(--ink);
+  border-radius:10px;width:42px;height:42px;font-size:1.2rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand-light);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 78% -10%,rgba(192,46,58,.20),transparent 62%),
+    linear-gradient(160deg,#171b22 0%,#242a35 55%,#1b2028 100%);
+  color:#f3eee7;
+  padding:clamp(3rem,8vw,5.5rem) 0 clamp(3rem,7vw,4.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-light);border:1px solid rgba(242,184,189,.45);
+  border-radius:999px;padding:.28rem .85rem;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.25;margin:0 0 1rem;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--brand-light);}
+.hero p{color:#cfc7bd;font-size:1.02rem;max-width:38em;margin:0 0 1.6rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+  text-decoration:none;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 12px 26px -14px rgba(192,46,58,.9);}
+.btn-primary:hover{background:var(--brand-deep);}
+.btn-ghost{background:transparent;color:#f3eee7;border-color:rgba(243,238,231,.4);}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;padding-top:1.2rem;border-top:1px solid rgba(243,238,231,.16);}
+.hero-stats dt{font-size:1.5rem;font-weight:800;color:#fff;line-height:1.2;}
+.hero-stats dd{margin:.15rem 0 0;font-size:.82rem;color:#a9a29a;letter-spacing:.04em;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:var(--radius);box-shadow:0 26px 60px -30px rgba(0,0,0,.9);border:1px solid rgba(255,255,255,.08);}
+.hero-caption{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(20,24,31,.72);backdrop-filter:blur(6px);
+  border-radius:10px;padding:.6rem .85rem;font-size:.8rem;color:#e6ded4;
+  border:1px solid rgba(255,255,255,.1);
+}
+
+/* Section basics */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.section-alt{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:52rem;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.5rem,3vw,2.05rem);margin:0 0 .7rem;line-height:1.35;font-weight:800;
+}
+.section-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.14em;
+  text-transform:uppercase;display:block;margin-bottom:.45rem;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.lead{font-size:1.04rem;color:var(--ink-soft);}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9e3da;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,24,31,.78);color:#f3eee7;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.93rem;line-height:1.75;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.8rem;color:#7b8492;}
+.like-btn{
+  border:1px solid var(--line);background:#fbf9f7;border-radius:999px;
+  padding:.22rem .7rem;font-size:.78rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand-light);color:var(--brand);}
+.like-btn.is-liked{background:#f7e2e4;border-color:var(--brand-light);color:var(--brand-deep);font-weight:600;}
+
+/* Team */
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;}
+.member{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;transition:transform .22s,box-shadow .22s;
+}
+.member:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.member img{border-radius:50%;width:104px;height:104px;object-fit:cover;margin:0 auto .8rem;border:3px solid #f0e9e0;}
+.member h3{margin:0 0 .2rem;font-size:1.02rem;}
+.member .role{color:var(--brand);font-size:.8rem;font-weight:600;letter-spacing:.04em;}
+.member p{font-size:.85rem;color:var(--ink-soft);margin:.55rem 0 0;line-height:1.7;}
+
+/* Filter & search */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:var(--bg-2);color:var(--ink-soft);
+  border-radius:999px;padding:.38rem .95rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;
+  font-family:inherit;background:var(--bg-2);color:var(--ink);min-width:min(240px,60vw);
+}
+.search-box input:focus{border-color:var(--brand-light);outline-offset:1px;}
+.empty-hint{color:#7b8492;font-size:.92rem;grid-column:1/-1;padding:1.2rem 0;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:60rem;}
+.faq-item{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:600;
+  color:var(--ink);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s;flex:0 0 auto;}
+.faq-item.is-open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.15rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.is-open .faq-a{display:block;}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.25rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:inline-block;font-weight:800;color:var(--brand-light);font-size:1.35rem;margin-bottom:.4rem;
+}
+.step h3{margin:0 0 .45rem;font-size:1rem;}
+.step p{margin:0;font-size:.89rem;color:var(--ink-soft);line-height:1.75;}
+
+/* Quote band */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),#5d1620 70%,#2a2126);
+  color:#f7efe7;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+}
+.band h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.6vw,1.85rem);}
+.band p{margin:0;color:#e2cfc6;font-size:.96rem;}
+.band .btn-primary{background:#f3eee7;color:var(--brand-deep);}
+.band .btn-primary:hover{background:#fff;}
+
+/* Footer */
+.site-footer{background:#171b22;color:#a9a29a;padding:2.8rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#f0e9e0;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+.site-footer p{font-size:.87rem;line-height:1.8;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#c3bbb1;font-size:.87rem;}
+.site-footer a:hover{color:var(--brand-light);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b847c;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 14px 30px -14px rgba(192,46,58,.9);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .28s;
+}
+.to-top.is-visible{opacity:1;pointer-events:auto;transform:none;}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);
+  background:#14181f;color:#f6f3ef;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.85rem;z-index:80;opacity:0;pointer-events:none;transition:all .28s;
+  box-shadow:0 18px 40px -20px rgba(0,0,0,.8);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .grid-4,.team-grid,.steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  body{font-size:.98rem;}
+  .nav-toggle{display:block;}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:var(--bg-2);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 1.25rem 1rem;}
+  .main-nav.is-open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.7rem .6rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .band{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .hero-stats{gap:1.4rem;}
+}
+@media (max-width:480px){
+  .grid-4,.team-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">姐</span>
+      短剧<span>姐妹功夫</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand" class="is-active">品牌</a></li>
+        <li><a href="#works">作品库</a></li>
+        <li><a href="#team">功夫姐妹</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#news">观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">武侠动作短剧 · 姐妹功夫女团</span>
+        <h1 id="heroTitle">短剧姐妹功夫：<em>以拳脚写故事</em>的武侠短剧创作品牌</h1>
+        <p>短剧姐妹功夫聚焦三到十分钟的武侠动作叙事，由一支能打、能演、能写的姐妹功夫团队担纲主力。从动作设计、分镜拆解到成片交付，我们用克制的镜头语言和真实的招式逻辑，把江湖里的情义、误会与和解讲得干净利落。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品库</a>
+          <a class="btn btn-ghost" href="#contact">发起短剧定制</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>126</dt><dd>已交付短剧集数</dd></div>
+          <div><dt>8</dt><dd>常驻功夫姐妹成员</dd></div>
+          <div><dt>3.2亿</dt><dd>累计播放量</dd></div>
+          <div><dt>48h</dt><dd>动作方案初稿反馈</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=70" alt="短剧姐妹功夫团队在训练场进行动作短剧的招式对练与走位排练" width="1000" height="667" loading="eager">
+        <figcaption class="hero-caption">姐妹功夫女团在开拍前完成完整的招式拆解与安全走位排练，确保每一场武侠短剧的动作既真实又可控。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">品牌主张</span>
+        <h2 id="brandTitle">短剧姐妹功夫凭什么值得被记住</h2>
+        <p class="lead">动作短剧最难的地方不是打得漂亮，而是打得有理。我们把姐妹之间的默契转成角色关系，把武学结构转成剧情节奏，让短剧姐妹功夫成为一条可被识别的武侠短剧创作方法论。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=70" alt="武侠短剧演员进行基本功训练，体现姐妹功夫团队的动作功底" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>真功夫打底，镜头才敢近</h3>
+            <p>短剧姐妹功夫的主力演员均有五年以上的武术或舞蹈训练背景，侧空翻、旋子、器械对打均可实拍完成。镜头可以贴近到拳面与呼吸的距离，动作短剧的质感因此不依赖剪辑掩盖。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="功夫短剧拍摄现场的灯光与动作调度沟通场景" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>一集一情绪，讲的是人和人</h3>
+            <p>我们拒绝让武侠短剧退化成招式拼贴。每集只解决一件事：一场误会、一次失信、一段放不下的旧约。姐妹功夫的女团阵容让双人戏与群戏都有天然默契，情绪推进不靠台词硬灌。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&q=70" alt="功夫短剧外景地晨雾中的山门与石阶，用于武侠场景搭建" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>把拍摄成本花在看得见的地方</h3>
+            <p>短剧姐妹功夫自建一套器械仓与场景复用库，竹林、山门、旧武馆、码头四套高频外景可快速换装。预算更多流向动作设计与摄影，动作短剧的每一帧都经得起逐帧回看。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">作品库</span>
+        <h2 id="worksTitle">短剧姐妹功夫代表作品与题材筛选</h2>
+        <p class="lead">按题材浏览我们的武侠短剧作品，可用关键词实时筛选。每一部短剧都在片尾保留了动作设计的原始分镜版本，便于合作方判断团队的创作习惯。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品筛选工具">
+        <button class="chip is-active" data-filter="all" type="button">全部作品</button>
+        <button class="chip" data-filter="武侠" type="button">武侠</button>
+        <button class="chip" data-filter="都市" type="button">都市</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+        <button class="chip" data-filter="青春" type="button">青春</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索片名、题材或关键词" aria-label="搜索短剧作品">
+        </div>
+      </div>
+
+      <div class="grid grid-4" id="worksGrid">
+        <article class="card" data-cat="武侠" data-key="竹林旧约 姐妹 双人 对剑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="武侠短剧《竹林旧约》中姐妹二人于竹海对剑的场景" width="700" height="440" loading="lazy">
+            <span class="card-tag">武侠</span>
+          </div>
+          <div class="card-body">
+            <h3>竹林旧约</h3>
+            <p>两姐妹十年重逢，一人守山门，一人带刀回。八集短剧，第三集一镜到底的竹海对剑成为口碑转折点。</p>
+            <div class="card-meta">
+              <span>8 集 · 6 分钟/集</span>
+              <button class="like-btn" type="button" data-likes="428"><span aria-hidden="true">♡</span><span class="like-count">428</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-key="拳馆 十二点 都市 姐妹 功夫">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="都市功夫短剧《拳馆十二点》中的夜间拳馆空间" width="700" height="440" loading="lazy">
+            <span class="card-tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>拳馆十二点</h3>
+            <p>市井拳馆的下班时段，三位姐妹替人挡下一场不该发生的约战。都市短剧的烟火气与功夫的硬碰硬就此接上。</p>
+            <div class="card-meta">
+              <span>12 集 · 5 分钟/集</span>
+              <button class="like-btn" type="button" data-likes="356"><span aria-hidden="true">♡</span><span class="like-count">356</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-key="第七式 悬疑 武谱 招式">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=700&q=70" alt="悬疑武侠短剧《第七式》的雪地追踪场景" width="700" height="440" loading="lazy">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七式</h3>
+            <p>一册缺失招式的旧谱，牵出三桩旧年悬案。动作短剧与推理结构结合，每集结尾固定留一个视觉线索。</p>
+            <div class="card-meta">
+              <span>10 集 · 7 分钟/集</span>
+              <button class="like-btn" type="button" data-likes="512"><span aria-hidden="true">♡</span><span class="like-count">512</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="青春" data-key="操场上  sisters 青春 校队 功夫">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70" alt="青春功夫短剧《操场上》的校园训练场场景" width="700" height="440" loading="lazy">
+            <span class="card-tag">青春</span>
+          </div>
+          <div class="card-body">
+            <h3>操场上</h3>
+            <p>校武术队的最后一次集体赛，五个女孩在毕业前学会的最后一件事是认输。轻松但不轻飘的青春武侠短剧。</p>
+            <div class="card-meta">
+              <span>6 集 · 5 分钟/集</span>
+              <button class="like-btn" type="button" data-likes="289"><span aria-hidden="true">♡</span><span class="like-count">289</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="武侠" data-key="长街 无灯 武侠 夜戏 姐妹">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70" alt="武侠短剧《长街无灯》的雨夜长街打斗布景" width="700" height="440" loading="lazy">
+            <span class="card-tag">武侠</span>
+          </div>
+          <div class="card-body">
+            <h3>长街无灯</h3>
+            <p>雨夜、长街、熄灭的灯。姐妹功夫用低照度摄影完成一场全段无对白的短剧冲突，靠脚步声与呼吸撑住张力。</p>
+            <div class="card-meta">
+              <span>5 集 · 8 分钟/集</span>
+              <button class="like-btn" type="button" data-likes="604"><span aria-hidden="true">♡</span><span class="like-count">604</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-key="送外卖的 高手 都市 功夫 喜剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=70" alt="都市功夫短剧《送外卖的高手》中的城市街巷骑行场景" width="700" height="440" loading="lazy">
+            <span class="card-tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>送外卖的高手</h3>
+            <p>一个隐藏身份的外卖骑手，一群街道上的麻烦事。轻喜剧节奏的功夫短剧，把动作设计塞进日常动线里。</p>
+            <div class="card-meta">
+              <span>9 集 · 4 分钟/集</span>
+              <button class="like-btn" type="button" data-likes="411"><span aria-hidden="true">♡</span><span class="like-count">411</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-key="双生 令牌 悬疑 姐妹 身份">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="悬疑短剧《双生令牌》中山顶雪线的对峙场景" width="700" height="440" loading="lazy">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>双生令牌</h3>
+            <p>一对姐妹持相同的信物，说不同的往事。短剧姐妹功夫在这里第一次尝试双时间线并置的动作结构。</p>
+            <div class="card-meta">
+              <span>11 集 · 6 分钟/集</span>
+              <button class="like-btn" type="button" data-likes="377"><span aria-hidden="true">♡</span><span class="like-count">377</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="青春" data-key="舞狮 女孩 青春 功夫 非遗">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=700&q=70" alt="青春功夫短剧《醒狮之后》中的舞狮道具与训练场" width="700" height="440" loading="lazy">
+            <span class="card-tag">青春</span>
+          </div>
+          <div class="card-body">
+            <h3>醒狮之后</h3>
+            <p>四个女孩接下一支快要散掉的舞狮队。短剧把南派狮艺的下盘功夫拆成段落，动作设计兼顾技术与人情。</p>
+            <div class="card-meta">
+              <span>7 集 · 6 分钟/集</span>
+              <button class="like-btn" type="button" data-likes="343"><span aria-hidden="true">♡</span><span class="like-count">343</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>没有找到匹配的短剧作品，请更换关键词或切换题材标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="team" aria-labelledby="teamTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">功夫姐妹</span>
+        <h2 id="teamTitle">一支能打能演能写的姐妹功夫女团</h2>
+        <p class="lead">短剧姐妹功夫的核心不是某一位演员，而是一套配合。八位常驻成员各有一段明确的功夫底色，也各自承担动作短剧里的固定职能，长期磨合让拍摄现场的反应速度成为竞争力。</p>
+      </div>
+      <div class="team-grid">
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=240&h=240&q=70" alt="短剧姐妹功夫成员沈一苇，负责长兵器与动作编排" width="240" height="240" loading="lazy">
+          <h3>沈一苇</h3>
+          <div class="role">队长 / 长兵器</div>
+          <p>十二年枪术训练，负责短剧的动作总设计，擅长把长兵器的距离感改成镜头里的压迫感。</p>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=240&h=240&q=70" alt="短剧姐妹功夫成员林见雪，担任武打替身与近身动作演绎" width="240" height="240" loading="lazy">
+          <h3>林见雪</h3>
+          <div class="role">近身格斗</div>
+          <p>拳击与散打双修，负责所有近身缠斗段落，也是团队安全风险的把关者。</p>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=240&h=240&q=70" alt="短剧姐妹功夫成员周小满，承担短剧编剧与分镜工作" width="240" height="240" loading="lazy">
+          <h3>周小满</h3>
+          <div class="role">编剧 / 分镜</div>
+          <p>出身戏曲武场，习惯先写动作再写台词，让武侠短剧的情绪落在身体反应上。</p>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=240&h=240&q=70" alt="短剧姐妹功夫成员白露，负责短剧摄影与低照度影像控制" width="240" height="240" loading="lazy">
+          <h3>白露</h3>
+          <div class="role">摄影指导</div>
+          <p>专注于低照度与雨戏拍摄，把功夫短剧的夜外景拍出明确的层次与呼吸感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">创作流程</span>
+        <h2 id="processTitle">一部武侠短剧从想法到交付的四个阶段</h2>
+        <p class="lead">短剧姐妹功夫的流程压缩得非常直接：先定动作支点，再定人物关系，最后才是场景与台词。这样做的结果是，任何一集单独拿出来都能成立，整季连起来也不会散。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>动作支点确立</h3>
+          <p>用不超过三行字写清这一集的核心动作场面：谁对谁、在什么空间、因为什么。支点不清，后续一律不启动。</p>
+        </article>
+        <article class="step">
+          <h3>招式与走位拆解</h3>
+          <p>把动作段落拆成可拍摄的招式组，标注镜头方向、安全距离与替身需求，输出图文并茂的动作分镜。</p>
+        </article>
+        <article class="step">
+          <h3>实拍与多机位保底</h3>
+          <p>动作短剧采用双机位加一台备机的方案，长镜头与切分镜头同时留素材，为后期节奏留出调整空间。</p>
+        </article>
+        <article class="step">
+          <h3>剪辑与动作音效重做</h3>
+          <p>功夫短剧的观感很大程度取决于声场。我们保留现场同期声，并对拳脚、衣袂、器械声音做精细重做。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">创作观察</span>
+        <h2 id="newsTitle">短剧姐妹功夫的近期动态与行业观察</h2>
+        <p class="lead">从动作短剧的行业惯例到姐妹功夫女团的日常训练，这里记录了团队在过去一年里的判断与调整。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&fit=crop&w=900&q=70" alt="短剧姐妹功夫团队在室内训练馆进行器械对练的画面" width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>为什么我们把每集时长压到六分钟以内</h3>
+            <p>武侠短剧的魅力在节奏，而不是信息量。六分钟正好够一次完整的动作起落与一次情绪转折，再长就要靠重复打斗填充。团队在近三季作品里统一了这个标准，观众的回看率反而更高。</p>
+            <div class="card-meta">
+              <span>2026-11-18</span>
+              <button class="like-btn" type="button" data-likes="187"><span aria-hidden="true">♡</span><span class="like-count">187</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483721310020-03333e577078?auto=format&fit=crop&w=900&q=70" alt="动作短剧拍摄现场的监视器与分镜脚本特写" width="900" height="560" loading="lazy">
+            </div>
+          <div class="card-body">
+            <h3>动作分镜的三条自检线，帮我们省掉一天重拍</h3>
+            <p>开拍前必须确认三件事：招式之间有没有安全间距、镜头方向会不会让观众失去左右关系、演员的发力点是否落在画面中间。三条全部通过，现场的返工率会明显下降，功夫短剧的拍摄效率也就上来了。</p>
+            <div class="card-meta">
+              <span>2026-10-29</span>
+              <button class="like-btn" type="button" data-likes="203"><span aria-hidden="true">♡</span><span class="like-count">203</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于短剧姐妹功夫的常见疑问</h2>
+        <p class="lead">点击问题即可展开答案。以下内容覆盖合作方式、演员招募与动作短剧的成本结构。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">承接哪些类型的短剧定制项目？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>短剧姐妹功夫主要承接武侠、都市与校园题材的动作短剧，单季规模在五到十五集之间。也可以按平台需求，把一场核心打斗扩展成整季的叙事骨架，再补齐人物关系与情感线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">团队如何在保证安全的前提下完成高强度动作？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有动作在排练场完成至少三轮完整走位，实拍时保留安全间距，并在镜头外设置专职保护人员。器械段落全部使用包胶道具，撞墙、跌落类动作由特技成员先走一遍确认角度。姐妹功夫女团的默契让现场沟通成本更低。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一部武侠短剧的制作周期一般多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>以六集、每集六分钟为例，从剧本定稿到成片交付通常为五到七周：剧本与动作分镜两周，实拍四到五天，后期剪辑与声音重做两周左右。若需要搭建特殊场景，周期会相应延长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否接受新人加入功夫姐妹演员阵容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>开放。我们更看重基础功底与稳定性，而非网络曝光度。投递时请提供近期的全身动作视频与一段三分钟以内的表演片段，团队会在两周内给出反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品的版权与后续分发如何约定？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>默认方案是委托方持有成片分发权，短剧姐妹功夫保留动作设计与分镜资料的署名与行业展示权。若涉及联合出品，可在项目启动会上单独约定收益结构与二次创作边界。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="contactTitle">把你要讲的那场打戏，交给短剧姐妹功夫</h2>
+          <p>无论是平台方的武侠短剧季度内容，还是品牌方需要一支带动作叙事的短剧，我们都可以从一次三十分钟的需求沟通开始。团队会在四十八小时内回复初步的动作方案思路。</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:hello@duanju-jm-kungfu.example" id="coopBtn">发起合作咨询</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>短剧姐妹功夫</h3>
+        <p>专注于武侠动作短剧创作的内容品牌，以姐妹功夫女团为核心班底，提供短剧定制、动作设计与IP孵化服务。我们相信，动作短剧的价值来自真实的招式与清楚的人情。</p>
+        <p>创作基地：杭州市滨江区创意园区 B 座三层</p>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#brand">品牌主张</a></li>
+          <li><a href="#works">作品库</a></li>
+          <li><a href="#team">功夫姐妹</a></li>
+          <li><a href="#process">创作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用信息</h3>
+        <ul>
+          <li><a href="#news">创作观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li><a href="mailto:hello@duanju-jm-kungfu.example">hello@duanju-jm-kungfu.example</a></li>
+          <li><a href="tel:+8657100000000">0571-8000 0000</a></li>
+          <li>工作日 10:00 - 19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 短剧姐妹功夫 · 保留所有权利</span>
+      <span>武侠短剧 · 动作短剧 · 姐妹功夫女团</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      var match = current && a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('is-active', match);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 作品标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var qMatch = !q || text.indexOf(q) !== -1;
+      var show = catMatch && qMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var base = parseInt(btn.dataset.likes, 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      countEl.textContent = liked ? base + 1 : base;
+      btn.querySelector('span[aria-hidden]').textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已为这部短剧点赞' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('is-visible', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 合作入口反馈 */
+  document.getElementById('coopBtn').addEventListener('click', function(){
+    showToast('已打开邮件客户端，我们会在两个工作日内回复');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"短剧姐妹功夫",
+  "alternateName":"短剧姐妹功夫武侠短剧创作机构",
+  "url":"https://www.duanju-jm-kungfu.example/",
+  "description":"短剧姐妹功夫是专注武侠动作短剧创作的内容品牌，以功夫兄弟……以功夫姐妹女团为核心班底，提供短剧定制、动作设计与IP孵化服务。",
+  "email":"hello@duanju-jm-kungfu.example",
+  "telephone":"+86-571-8000-0000",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"杭州市",
+    "addressRegion":"浙江省",
+    "streetAddress":"滨江区创意园区 B 座三层",
+    "addressCountry":"CN"
+  },
+  "knowsAbout":["武侠短剧","动作短剧","功夫短剧","短剧IP孵化","动作设计"]
+}
+</script>
+</body>
+</html>
